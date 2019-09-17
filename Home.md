@@ -1,6 +1,6 @@
 Welcome to the dev wiki!
 
-[[File:bridge.png|Bridge?]]
+[[bridge.png|alt=Bridge]]
 
 END
 END
